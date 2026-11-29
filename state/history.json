@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-11-28T00:04:40.789Z",
+  "last_successful_run_at": "2026-11-29T00:00:56.648Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -2426,6 +2426,106 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-11-28.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.34813",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "source_keys": [
+        "arxiv:2611.34813"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.34813"
+      ],
+      "first_seen_at": "2026-11-29",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-11-29",
+      "last_reported_date": "2026-11-29",
+      "last_reported_summary": "比较编程 Agent 和视频模型解决视觉推理任务。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-11-29.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.34290",
+      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+      "source_keys": [
+        "arxiv:2611.34290"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.34290"
+      ],
+      "first_seen_at": "2026-11-29",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-11-29",
+      "last_reported_date": "2026-11-29",
+      "last_reported_summary": "多 Agent 跟踪故事状态并协调长视频镜头。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-11-29.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.32238",
+      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+      "source_keys": [
+        "arxiv:2611.32238"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.32238"
+      ],
+      "first_seen_at": "2026-11-29",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-11-29",
+      "last_reported_date": "2026-11-29",
+      "last_reported_summary": "通过训练扩大 Agent 向机器人策略交接的可靠区域。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-11-29.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.34237",
+      "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
+      "source_keys": [
+        "arxiv:2611.34237"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.34237"
+      ],
+      "first_seen_at": "2026-11-29",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-11-29",
+      "last_reported_date": "2026-11-29",
+      "last_reported_summary": "用多模态检查和精简反馈改进代码驱动的视频生成。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-11-29.md"
+      ]
+    },
+    {
+      "work_id": "github:cursor/plugins",
+      "title": "cursor/plugins",
+      "source_keys": [
+        "github:cursor/plugins"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://github.com/cursor/plugins"
+      ],
+      "first_seen_at": "2026-11-29",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-11-29",
+      "last_reported_date": "2026-11-29",
+      "last_reported_summary": "Cursor 官方插件目录和开发工具集。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-11-29.md"
       ]
     }
   ]
