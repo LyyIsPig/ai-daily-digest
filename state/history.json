@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-11-29T23:59:02.173Z",
+  "last_successful_run_at": "2026-12-01T00:00:01.352Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -2626,6 +2626,112 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-11-30.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.24578",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "source_keys": [
+        "arxiv:2611.24578"
+      ],
+      "aliases": [
+        "github:beita6969/basersi"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.24578",
+        "https://github.com/beita6969/BaseRSI"
+      ],
+      "first_seen_at": "2026-12-01",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-01",
+      "last_reported_date": "2026-12-01",
+      "last_reported_summary": "通过免训练权重编辑将 harness 改进写入视觉语言模型。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-01.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.34703",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "source_keys": [
+        "arxiv:2611.34703"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.34703"
+      ],
+      "first_seen_at": "2026-12-01",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-01",
+      "last_reported_date": "2026-12-01",
+      "last_reported_summary": "用异步调度和采样管理多任务强化学习。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-01.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.34646",
+      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "source_keys": [
+        "arxiv:2611.34646"
+      ],
+      "aliases": [
+        "github:tokenwave-ai/ree"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.34646",
+        "https://github.com/TokenWave-AI/REE"
+      ],
+      "first_seen_at": "2026-12-01",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-01",
+      "last_reported_date": "2026-12-01",
+      "last_reported_summary": "评估 Agent 改进科研起始方案的能力。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-01.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.35765",
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "source_keys": [
+        "arxiv:2611.35765"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.35765"
+      ],
+      "first_seen_at": "2026-12-01",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-01",
+      "last_reported_date": "2026-12-01",
+      "last_reported_summary": "研究只有单次用户反馈时 Agent 如何从部署经验学习。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-01.md"
+      ]
+    },
+    {
+      "work_id": "github:jingyaogong/minimind",
+      "title": "jingyaogong/minimind",
+      "source_keys": [
+        "github:jingyaogong/minimind"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://github.com/jingyaogong/minimind"
+      ],
+      "first_seen_at": "2026-12-01",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-01",
+      "last_reported_date": "2026-12-01",
+      "last_reported_summary": "以小型模型和教学代码展示语言模型训练流程。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-01.md"
       ]
     }
   ]
