@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-01T00:00:01.352Z",
+  "last_successful_run_at": "2026-12-02T00:01:35.081Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -2732,6 +2732,106 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-01.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.38132",
+      "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+      "source_keys": [
+        "arxiv:2611.38132"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.38132"
+      ],
+      "first_seen_at": "2026-12-02",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-02",
+      "last_reported_date": "2026-12-02",
+      "last_reported_summary": "按 Agent 当前步骤检索、选择和加载技能。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-02.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.36464",
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "source_keys": [
+        "arxiv:2611.36464"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.36464"
+      ],
+      "first_seen_at": "2026-12-02",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-02",
+      "last_reported_date": "2026-12-02",
+      "last_reported_summary": "评估具身 Agent 探索、记忆与跨阶段任务规划。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-02.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.39988",
+      "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+      "source_keys": [
+        "arxiv:2611.39988"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.39988"
+      ],
+      "first_seen_at": "2026-12-02",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-02",
+      "last_reported_date": "2026-12-02",
+      "last_reported_summary": "用可执行工程和对象级检查评估视频制作 Agent。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-02.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.29912",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "source_keys": [
+        "arxiv:2611.29912"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.29912"
+      ],
+      "first_seen_at": "2026-12-02",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-02",
+      "last_reported_date": "2026-12-02",
+      "last_reported_summary": "用结构化空间记忆和重新定位支持多次导航。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-02.md"
+      ]
+    },
+    {
+      "work_id": "github:mjmirza/app-store-compliance",
+      "title": "mjmirza/app-store-compliance",
+      "source_keys": [
+        "github:mjmirza/app-store-compliance"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://github.com/mjmirza/app-store-compliance"
+      ],
+      "first_seen_at": "2026-12-02",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-02",
+      "last_reported_date": "2026-12-02",
+      "last_reported_summary": "为移动应用发布准备提供检查清单和 Agent 技能。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-02.md"
       ]
     }
   ]
