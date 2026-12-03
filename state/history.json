@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-02T00:01:35.081Z",
+  "last_successful_run_at": "2026-12-03T00:05:56.805Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -2832,6 +2832,112 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-02.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "source_keys": [
+        "arxiv:2612.02442"
+      ],
+      "aliases": [
+        "github:microsoft/freehand"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.02442",
+        "https://github.com/microsoft/FreeHand"
+      ],
+      "first_seen_at": "2026-12-03",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-03",
+      "last_reported_date": "2026-12-03",
+      "last_reported_summary": "比较减少预设决策的 Agent harness 与多种基线。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-03.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.41901",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "source_keys": [
+        "arxiv:2611.41901"
+      ],
+      "aliases": [
+        "github:microsoft/envopt"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.41901",
+        "https://github.com/microsoft/EnvOpt"
+      ],
+      "first_seen_at": "2026-12-03",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-03",
+      "last_reported_date": "2026-12-03",
+      "last_reported_summary": "根据训练目标和反馈迭代构造可执行环境。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-03.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.02431",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "source_keys": [
+        "arxiv:2612.02431"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.02431"
+      ],
+      "first_seen_at": "2026-12-03",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-03",
+      "last_reported_date": "2026-12-03",
+      "last_reported_summary": "利用人类偏好和搜索演化开放任务的评估器。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-03.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.00862",
+      "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+      "source_keys": [
+        "arxiv:2612.00862"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.00862"
+      ],
+      "first_seen_at": "2026-12-03",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-03",
+      "last_reported_date": "2026-12-03",
+      "last_reported_summary": "从 PR 历史构造代码审查任务与验证轨迹。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-03.md"
+      ]
+    },
+    {
+      "work_id": "github:zhouxiaoka/autoclip",
+      "title": "zhouxiaoka/autoclip",
+      "source_keys": [
+        "github:zhouxiaoka/autoclip"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://github.com/zhouxiaoka/autoclip"
+      ],
+      "first_seen_at": "2026-12-03",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-03",
+      "last_reported_date": "2026-12-03",
+      "last_reported_summary": "本地优先的视频剪辑工具，提供 Agent MCP 接入。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-03.md"
       ]
     }
   ]
