@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-03T00:05:56.805Z",
+  "last_successful_run_at": "2026-12-05T00:04:56Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -2938,6 +2938,115 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-03.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.41659",
+      "title": "Time to Ground",
+      "source_keys": [
+        "arxiv:2611.41659"
+      ],
+      "aliases": [
+        "github:dang-ai/screenspot-efficiency-code"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.41659",
+        "https://github.com/dang-ai/screenspot-efficiency-code"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-05",
+      "last_reported_date": "2026-12-05",
+      "last_reported_summary": "界面定位准确率与时间联合评估",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-05.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.04357",
+      "title": "Grounded Policy Learning",
+      "source_keys": [
+        "arxiv:2612.04357"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.04357"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-05",
+      "last_reported_date": "2026-12-05",
+      "last_reported_summary": "反事实界面训练电脑操作策略",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-05.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.02821",
+      "title": "DR Tulu 2",
+      "source_keys": [
+        "arxiv:2612.02821"
+      ],
+      "aliases": [
+        "github:allenai/dr-tulu2"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.02821",
+        "https://github.com/allenai/dr-tulu2"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-05",
+      "last_reported_date": "2026-12-05",
+      "last_reported_summary": "以模拟检索环境训练研究 Agent",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-05.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.41408",
+      "title": "Programmatic Multimodal Memory",
+      "source_keys": [
+        "arxiv:2611.41408"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.41408"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-05",
+      "last_reported_date": "2026-12-05",
+      "last_reported_summary": "代码检索长视频时间索引记忆",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-05.md"
+      ]
+    },
+    {
+      "work_id": "github:1448290368",
+      "title": "phnx-labs/browser-cli",
+      "source_keys": [
+        "github:1448290368",
+        "github:phnx-labs/browser-cli"
+      ],
+      "aliases": [
+        "github:phnx-labs/browser-cli"
+      ],
+      "source_urls": [
+        "https://github.com/phnx-labs/browser-cli"
+      ],
+      "first_seen_at": "2026-12-05",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-05",
+      "last_reported_date": "2026-12-05",
+      "last_reported_summary": "命令行控制浏览器并隔离 Agent 标签页",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-05.md"
       ]
     }
   ]
