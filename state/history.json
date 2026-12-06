@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-05T00:04:56Z",
+  "last_successful_run_at": "2026-12-06T00:03:46Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3047,6 +3047,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-05.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.00725",
+      "title": "PuzzleMixEscape",
+      "source_keys": [
+        "arxiv:2612.00725"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.00725"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-06",
+      "last_reported_date": "2026-12-06",
+      "last_reported_summary": "密室中的探索、记忆和多步推理",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-06.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.05675",
+      "title": "Dream-Folding-Bench",
+      "source_keys": [
+        "arxiv:2612.05675"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.05675"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-06",
+      "last_reported_date": "2026-12-06",
+      "last_reported_summary": "开卷和闭卷的蛋白质结构预测评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-06.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.04874",
+      "title": "TMin",
+      "source_keys": [
+        "arxiv:2612.04874"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.04874"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-06",
+      "last_reported_date": "2026-12-06",
+      "last_reported_summary": "终端 Agent 强化学习与奖励作弊",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-06.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.34778",
+      "title": "Toward Agentic Robotics",
+      "source_keys": [
+        "arxiv:2611.34778"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.34778"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-06",
+      "last_reported_date": "2026-12-06",
+      "last_reported_summary": "机器人 Agent harness 设计研究",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-06.md"
+      ]
+    },
+    {
+      "work_id": "github:1438731783",
+      "title": "goadesign/chorus",
+      "source_keys": [
+        "github:1438731783",
+        "github:goadesign/chorus"
+      ],
+      "aliases": [
+        "github:goadesign/chorus"
+      ],
+      "source_urls": [
+        "https://github.com/goadesign/chorus"
+      ],
+      "first_seen_at": "2026-12-06",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-06",
+      "last_reported_date": "2026-12-06",
+      "last_reported_summary": "编程 Agent 的任务板与消息协作",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-06.md"
       ]
     }
   ]
