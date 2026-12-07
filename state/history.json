@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-06T00:03:46Z",
+  "last_successful_run_at": "2026-12-07T00:05:15Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3150,6 +3150,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-06.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.06137",
+      "title": "Signals, Not Verdicts",
+      "source_keys": [
+        "arxiv:2612.06137"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.06137"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-07",
+      "last_reported_date": "2026-12-07",
+      "last_reported_summary": "工具调用的状态化风险信号",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-07.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.02332",
+      "title": "Lumine 2",
+      "source_keys": [
+        "arxiv:2612.02332"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.02332"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-07",
+      "last_reported_date": "2026-12-07",
+      "last_reported_summary": "多时间尺度记忆的游戏 Agent",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-07.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.04946",
+      "title": "Predict the Product, Not the Observation",
+      "source_keys": [
+        "arxiv:2612.04946"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.04946"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-07",
+      "last_reported_date": "2026-12-07",
+      "last_reported_summary": "预测代码修改的产品行为",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-07.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.06161",
+      "title": "NetHack+",
+      "source_keys": [
+        "arxiv:2612.06161"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.06161"
+      ],
+      "first_seen_at": "2026-12-04",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-07",
+      "last_reported_date": "2026-12-07",
+      "last_reported_summary": "支持可配置和存档的长程 Agent 环境",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-07.md"
+      ]
+    },
+    {
+      "work_id": "github:1466439697",
+      "title": "odinokov/lean-harness",
+      "source_keys": [
+        "github:1466439697",
+        "github:odinokov/lean-harness"
+      ],
+      "aliases": [
+        "github:odinokov/lean-harness"
+      ],
+      "source_urls": [
+        "https://github.com/odinokov/lean-harness"
+      ],
+      "first_seen_at": "2026-12-07",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-07",
+      "last_reported_date": "2026-12-07",
+      "last_reported_summary": "编程助手上下文与任务协作配置指南",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-07.md"
       ]
     }
   ]
