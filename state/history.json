@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-07T00:05:15Z",
+  "last_successful_run_at": "2026-12-07T23:59:44Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3253,6 +3253,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-07.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.04464",
+      "title": "ORGWorld",
+      "source_keys": [
+        "arxiv:2612.04464"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.04464"
+      ],
+      "first_seen_at": "2026-12-07",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-08",
+      "last_reported_date": "2026-12-08",
+      "last_reported_summary": "企业环境全天协作评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-08.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.07271",
+      "title": "MobileWorld-Safety",
+      "source_keys": [
+        "arxiv:2612.07271"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.07271"
+      ],
+      "first_seen_at": "2026-12-07",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-08",
+      "last_reported_date": "2026-12-08",
+      "last_reported_summary": "手机 Agent 安全与自主性评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-08.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.06455",
+      "title": "NatureSwarm",
+      "source_keys": [
+        "arxiv:2612.06455"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.06455"
+      ],
+      "first_seen_at": "2026-12-07",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-08",
+      "last_reported_date": "2026-12-08",
+      "last_reported_summary": "大规模多 Agent 的分布式协调",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-08.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.03336",
+      "title": "ProgramGen",
+      "source_keys": [
+        "arxiv:2612.03336"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.03336"
+      ],
+      "first_seen_at": "2026-12-07",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-08",
+      "last_reported_date": "2026-12-08",
+      "last_reported_summary": "从仓库生成长程编程训练环境",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-08.md"
+      ]
+    },
+    {
+      "work_id": "github:1486610630",
+      "title": "proofofian/agent-budget-conformance",
+      "source_keys": [
+        "github:1486610630",
+        "github:proofofian/agent-budget-conformance"
+      ],
+      "aliases": [
+        "github:proofofian/agent-budget-conformance"
+      ],
+      "source_urls": [
+        "https://github.com/proofofian/agent-budget-conformance"
+      ],
+      "first_seen_at": "2026-12-08",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-08",
+      "last_reported_date": "2026-12-08",
+      "last_reported_summary": "Agent 钱包支出限制的一致性测试",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-08.md"
       ]
     }
   ]
