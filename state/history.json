@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-07T23:59:44Z",
+  "last_successful_run_at": "2026-12-09T00:03:48Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3356,6 +3356,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-08.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.08340",
+      "title": "VerticalExploit",
+      "source_keys": [
+        "arxiv:2612.08340"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.08340"
+      ],
+      "first_seen_at": "2026-12-08",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-09",
+      "last_reported_date": "2026-12-09",
+      "last_reported_summary": "业务任务中的漏洞利用评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-09.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.10884",
+      "title": "DejaVuBench",
+      "source_keys": [
+        "arxiv:2612.10884"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.10884"
+      ],
+      "first_seen_at": "2026-12-08",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-09",
+      "last_reported_date": "2026-12-09",
+      "last_reported_summary": "超长任务 Agent 经验和记忆评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-09.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.10354",
+      "title": "Nanolize Code with Agents",
+      "source_keys": [
+        "arxiv:2612.10354"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.10354"
+      ],
+      "first_seen_at": "2026-12-08",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-09",
+      "last_reported_date": "2026-12-09",
+      "last_reported_summary": "用行为检查约束代码精简",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-09.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.10424",
+      "title": "ParaOmniAgent",
+      "source_keys": [
+        "arxiv:2612.10424"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.10424"
+      ],
+      "first_seen_at": "2026-12-08",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-09",
+      "last_reported_date": "2026-12-09",
+      "last_reported_summary": "主动音视频探索与并行子 Agent",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-09.md"
+      ]
+    },
+    {
+      "work_id": "github:1081770999",
+      "title": "vercel/workflow",
+      "source_keys": [
+        "github:1081770999",
+        "github:vercel/workflow"
+      ],
+      "aliases": [
+        "github:vercel/workflow"
+      ],
+      "source_urls": [
+        "https://github.com/vercel/workflow"
+      ],
+      "first_seen_at": "2026-12-09",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-09",
+      "last_reported_date": "2026-12-09",
+      "last_reported_summary": "JavaScript 工作流持久化、重试和暂停",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-09.md"
       ]
     }
   ]
