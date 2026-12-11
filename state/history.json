@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-10T00:02:54Z",
+  "last_successful_run_at": "2026-12-11T00:06:11Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3562,6 +3562,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-10.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.13082",
+      "title": "OpticsLab",
+      "source_keys": [
+        "arxiv:2612.13082"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.13082"
+      ],
+      "first_seen_at": "2026-12-10",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-11",
+      "last_reported_date": "2026-12-11",
+      "last_reported_summary": "光学实验室仿真与 Agent 测试",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-11.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.13254",
+      "title": "Spec2Repo",
+      "source_keys": [
+        "arxiv:2612.13254"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.13254"
+      ],
+      "first_seen_at": "2026-12-10",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-11",
+      "last_reported_date": "2026-12-11",
+      "last_reported_summary": "依据行为规格生成完整仓库的评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-11.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.11116",
+      "title": "ClickWise",
+      "source_keys": [
+        "arxiv:2612.11116"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.11116"
+      ],
+      "first_seen_at": "2026-12-10",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-11",
+      "last_reported_date": "2026-12-11",
+      "last_reported_summary": "GUI 目标可操作性评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-11.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.11711",
+      "title": "Action Decision Models for Computer Use",
+      "source_keys": [
+        "arxiv:2612.11711"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.11711"
+      ],
+      "first_seen_at": "2026-12-10",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-11",
+      "last_reported_date": "2026-12-11",
+      "last_reported_summary": "从前瞻比较学习电脑操作偏好",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-11.md"
+      ]
+    },
+    {
+      "work_id": "github:1439307416",
+      "title": "workbench-soft/agent-skills",
+      "source_keys": [
+        "github:1439307416",
+        "github:workbench-soft/agent-skills"
+      ],
+      "aliases": [
+        "github:workbench-soft/agent-skills"
+      ],
+      "source_urls": [
+        "https://github.com/workbench-soft/agent-skills"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-11",
+      "last_reported_date": "2026-12-11",
+      "last_reported_summary": "编程工作中的技能文件与安装说明",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-11.md"
       ]
     }
   ]
