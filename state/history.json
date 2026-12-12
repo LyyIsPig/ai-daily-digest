@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-11T00:06:11Z",
+  "last_successful_run_at": "2026-12-12T00:01:01Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3665,6 +3665,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-11.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.15230",
+      "title": "SearchEvo",
+      "source_keys": [
+        "arxiv:2612.15230"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.15230"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-12",
+      "last_reported_date": "2026-12-12",
+      "last_reported_summary": "搜索 Agent 框架分层迭代",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-12.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.16984",
+      "title": "Search-Engine Bench",
+      "source_keys": [
+        "arxiv:2612.16984"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.16984"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-12",
+      "last_reported_date": "2026-12-12",
+      "last_reported_summary": "编程 Agent 搜索引擎开发评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-12.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.05288",
+      "title": "Perdura",
+      "source_keys": [
+        "arxiv:2612.05288"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.05288"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-12",
+      "last_reported_date": "2026-12-12",
+      "last_reported_summary": "运行时维护 Agent 状态",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-12.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.07307",
+      "title": "GoodCodeBench",
+      "source_keys": [
+        "arxiv:2612.07307"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.07307"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-12",
+      "last_reported_date": "2026-12-12",
+      "last_reported_summary": "代码审查和可维护性评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-12.md"
+      ]
+    },
+    {
+      "work_id": "github:1224605485",
+      "title": "yusukeshib/babysit",
+      "source_keys": [
+        "github:1224605485",
+        "github:yusukeshib/babysit"
+      ],
+      "aliases": [
+        "github:yusukeshib/babysit"
+      ],
+      "source_urls": [
+        "https://github.com/yusukeshib/babysit"
+      ],
+      "first_seen_at": "2026-12-12",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-12",
+      "last_reported_date": "2026-12-12",
+      "last_reported_summary": "跨终端管理命令会话",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-12.md"
       ]
     }
   ]
