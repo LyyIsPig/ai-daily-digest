@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-12T00:01:01Z",
+  "last_successful_run_at": "2026-12-12T23:59:02Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3768,6 +3768,112 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-12.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.17172",
+      "title": "PyRUA-Coder 1.0",
+      "source_keys": [
+        "arxiv:2612.17172"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.17172"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-13",
+      "last_reported_date": "2026-12-13",
+      "last_reported_summary": "代码表达的机器人动作与上下文",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-13.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.14377",
+      "title": "MobileRUA",
+      "source_keys": [
+        "arxiv:2612.14377"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.14377"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-13",
+      "last_reported_date": "2026-12-13",
+      "last_reported_summary": "家庭移动操作的空间提示与分层动作",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-13.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.40844",
+      "title": "JARVIS-Bench",
+      "source_keys": [
+        "arxiv:2611.40844"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.40844"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-13",
+      "last_reported_date": "2026-12-13",
+      "last_reported_summary": "长期个人轨迹与个性化 Agent 评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-13.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.16400",
+      "title": "B-MEM",
+      "source_keys": [
+        "arxiv:2612.16400"
+      ],
+      "aliases": [
+        "github:kms0805/b-mem"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.16400",
+        "https://github.com/kms0805/B-Mem"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-13",
+      "last_reported_date": "2026-12-13",
+      "last_reported_summary": "按状态调整检索到的技能",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-13.md"
+      ]
+    },
+    {
+      "work_id": "github:1477446496",
+      "title": "nulljosh/jmux",
+      "source_keys": [
+        "github:1477446496",
+        "github:nulljosh/jmux"
+      ],
+      "aliases": [
+        "github:nulljosh/jmux"
+      ],
+      "source_urls": [
+        "https://github.com/nulljosh/jmux"
+      ],
+      "first_seen_at": "2026-12-13",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-13",
+      "last_reported_date": "2026-12-13",
+      "last_reported_summary": "终端工作区和编程 Agent 状态管理",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-13.md"
       ]
     }
   ]
