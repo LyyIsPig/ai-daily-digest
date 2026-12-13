@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-12T23:59:02Z",
+  "last_successful_run_at": "2026-12-13T23:58:52Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3874,6 +3874,112 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-13.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.15631",
+      "title": "Qwen-SVG",
+      "source_keys": [
+        "arxiv:2612.15631"
+      ],
+      "aliases": [
+        "github:qwenlm/qwen-svg"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.15631",
+        "https://github.com/QwenLM/Qwen-SVG"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-14",
+      "last_reported_date": "2026-12-14",
+      "last_reported_summary": "代码表示的多模态生成",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-14.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.17181",
+      "title": "3D Coding",
+      "source_keys": [
+        "arxiv:2612.17181"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.17181"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-14",
+      "last_reported_date": "2026-12-14",
+      "last_reported_summary": "程序化三维内容的综述",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-14.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.15466",
+      "title": "Proof or Hack",
+      "source_keys": [
+        "arxiv:2612.15466"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.15466"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-14",
+      "last_reported_date": "2026-12-14",
+      "last_reported_summary": "利用跨任务迁移检查潜在验证漏洞",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-14.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "source_keys": [
+        "arxiv:2612.17132"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.17132"
+      ],
+      "first_seen_at": "2026-12-11",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-14",
+      "last_reported_date": "2026-12-14",
+      "last_reported_summary": "预测执行时观察的机器人控制",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-14.md"
+      ]
+    },
+    {
+      "work_id": "github:1410331061",
+      "title": "ClickHouse/loom",
+      "source_keys": [
+        "github:1410331061",
+        "github:clickhouse/loom"
+      ],
+      "aliases": [
+        "github:clickhouse/loom"
+      ],
+      "source_urls": [
+        "https://github.com/ClickHouse/loom"
+      ],
+      "first_seen_at": "2026-12-14",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-14",
+      "last_reported_date": "2026-12-14",
+      "last_reported_summary": "关联代码的编程 Agent 共享记忆",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-14.md"
       ]
     }
   ]
