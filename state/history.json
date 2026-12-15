@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-13T23:58:52Z",
+  "last_successful_run_at": "2026-12-14T23:59:42Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -3980,6 +3980,112 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-14.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.18226",
+      "title": "CoWISE",
+      "source_keys": [
+        "arxiv:2612.18226"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.18226"
+      ],
+      "first_seen_at": "2026-12-14",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-15",
+      "last_reported_date": "2026-12-15",
+      "last_reported_summary": "联合训练 Agent 与世界模型",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-15.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.18769",
+      "title": "RSI-Compass",
+      "source_keys": [
+        "arxiv:2612.18769"
+      ],
+      "aliases": [
+        "github:hypervolve-ai/rsi-compass"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.18769",
+        "https://github.com/hypervolve-ai/rsi-compass"
+      ],
+      "first_seen_at": "2026-12-14",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-15",
+      "last_reported_date": "2026-12-15",
+      "last_reported_summary": "自主研究与自我改进评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-15.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.03355",
+      "title": "LatentCommBench",
+      "source_keys": [
+        "arxiv:2612.03355"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.03355"
+      ],
+      "first_seen_at": "2026-12-14",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-15",
+      "last_reported_date": "2026-12-15",
+      "last_reported_summary": "多 Agent 潜在通信受控评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-15.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.12533",
+      "title": "AnyTool-Agent",
+      "source_keys": [
+        "arxiv:2612.12533"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.12533"
+      ],
+      "first_seen_at": "2026-12-14",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-15",
+      "last_reported_date": "2026-12-15",
+      "last_reported_summary": "API 规格和执行反馈训练工具使用",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-15.md"
+      ]
+    },
+    {
+      "work_id": "github:1477949926",
+      "title": "negativexq/agent-reliability-platform",
+      "source_keys": [
+        "github:1477949926",
+        "github:negativexq/agent-reliability-platform"
+      ],
+      "aliases": [
+        "github:negativexq/agent-reliability-platform"
+      ],
+      "source_urls": [
+        "https://github.com/negativexq/agent-reliability-platform"
+      ],
+      "first_seen_at": "2026-12-15",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-15",
+      "last_reported_date": "2026-12-15",
+      "last_reported_summary": "Agent 场景测试、追踪和发布策略",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-15.md"
       ]
     }
   ]
