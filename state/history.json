@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-16T00:05:14Z",
+  "last_successful_run_at": "2026-12-16T23:58:18Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4192,6 +4192,115 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-16.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.24800",
+      "title": "Sage Evolve",
+      "source_keys": [
+        "arxiv:2612.24800"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.24800"
+      ],
+      "first_seen_at": "2026-12-16",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-17",
+      "last_reported_date": "2026-12-17",
+      "last_reported_summary": "动态观察与模型后训练双循环",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-17.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.24625",
+      "title": "CertMem",
+      "source_keys": [
+        "arxiv:2612.24625"
+      ],
+      "aliases": [
+        "github:eonhao/certmem"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.24625",
+        "https://github.com/EonHao/CertMem"
+      ],
+      "first_seen_at": "2026-12-16",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-17",
+      "last_reported_date": "2026-12-17",
+      "last_reported_summary": "冲突证据中的长期记忆确定答案",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-17.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.24280",
+      "title": "More Agents, More Echo",
+      "source_keys": [
+        "arxiv:2612.24280"
+      ],
+      "aliases": [
+        "github:eonhao/agentecho"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.24280",
+        "https://github.com/EonHao/AgentEcho"
+      ],
+      "first_seen_at": "2026-12-16",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-17",
+      "last_reported_date": "2026-12-17",
+      "last_reported_summary": "多 Agent 信息重复与缺失事实传递",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-17.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.22969",
+      "title": "SkillRefiner",
+      "source_keys": [
+        "arxiv:2612.22969"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.22969"
+      ],
+      "first_seen_at": "2026-12-16",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-17",
+      "last_reported_date": "2026-12-17",
+      "last_reported_summary": "从历史轨迹离线修订技能",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-17.md"
+      ]
+    },
+    {
+      "work_id": "github:1421032559",
+      "title": "Witek-Witek/langgraph-hitl-agent",
+      "source_keys": [
+        "github:1421032559",
+        "github:witek-witek/langgraph-hitl-agent"
+      ],
+      "aliases": [
+        "github:witek-witek/langgraph-hitl-agent"
+      ],
+      "source_urls": [
+        "https://github.com/Witek-Witek/langgraph-hitl-agent"
+      ],
+      "first_seen_at": "2026-12-17",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-17",
+      "last_reported_date": "2026-12-17",
+      "last_reported_summary": "可恢复的 Agent 事件流与人工审批",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-17.md"
       ]
     }
   ]
