@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-14T23:59:42Z",
+  "last_successful_run_at": "2026-12-16T00:05:14Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4086,6 +4086,112 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-15.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.18501",
+      "title": "OpenPhysics-Bench",
+      "source_keys": [
+        "arxiv:2612.18501"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.18501"
+      ],
+      "first_seen_at": "2026-12-15",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-16",
+      "last_reported_date": "2026-12-16",
+      "last_reported_summary": "开放物理研究任务与验证",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-16.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.21487",
+      "title": "Thanks for Failing",
+      "source_keys": [
+        "arxiv:2612.21487"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.21487"
+      ],
+      "first_seen_at": "2026-12-15",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-16",
+      "last_reported_date": "2026-12-16",
+      "last_reported_summary": "结合失败历史与独立采样的推理搜索",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-16.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.18192",
+      "title": "CoGrow",
+      "source_keys": [
+        "arxiv:2612.18192"
+      ],
+      "aliases": [
+        "github:pku-value-lab/cogrow"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.18192",
+        "https://github.com/PKU-VaLuE-Lab/CoGrow"
+      ],
+      "first_seen_at": "2026-12-15",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-16",
+      "last_reported_date": "2026-12-16",
+      "last_reported_summary": "规划器与控制器协同演化",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-16.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.21234",
+      "title": "PreMortem",
+      "source_keys": [
+        "arxiv:2612.21234"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.21234"
+      ],
+      "first_seen_at": "2026-12-15",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-16",
+      "last_reported_date": "2026-12-16",
+      "last_reported_summary": "预测代码改动收益",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-16.md"
+      ]
+    },
+    {
+      "work_id": "github:1377544394",
+      "title": "kixel-ai/quest",
+      "source_keys": [
+        "github:1377544394",
+        "github:kixel-ai/quest"
+      ],
+      "aliases": [
+        "github:kixel-ai/quest"
+      ],
+      "source_urls": [
+        "https://github.com/kixel-ai/quest"
+      ],
+      "first_seen_at": "2026-12-16",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-16",
+      "last_reported_date": "2026-12-16",
+      "last_reported_summary": "仓库内计划与开发任务依赖管理",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-16.md"
       ]
     }
   ]
