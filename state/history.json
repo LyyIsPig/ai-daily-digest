@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-17T23:59:14Z",
+  "last_successful_run_at": "2026-12-18T23:57:31Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4413,6 +4413,89 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-18.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.28817",
+      "title": "ARC-AGI-3D",
+      "source_keys": [
+        "arxiv:2612.28817"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.28817"
+      ],
+      "first_seen_at": "2026-12-19",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-19",
+      "last_reported_date": "2026-12-19",
+      "last_reported_summary": "抽象目标下的三维环境任务评测",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-19.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.29160",
+      "title": "ESPA",
+      "source_keys": [
+        "arxiv:2612.29160"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.29160"
+      ],
+      "first_seen_at": "2026-12-19",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-19",
+      "last_reported_date": "2026-12-19",
+      "last_reported_summary": "面向消费设备的大模型个人助手",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-19.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.25928",
+      "title": "Codar-Bio-Bench",
+      "source_keys": [
+        "arxiv:2612.25928"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.25928"
+      ],
+      "first_seen_at": "2026-12-19",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-19",
+      "last_reported_date": "2026-12-19",
+      "last_reported_summary": "以证据和图表核验评测生物信息学 Agent",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-19.md"
+      ]
+    },
+    {
+      "work_id": "github:1024554267",
+      "title": "NousResearch/hermes-agent",
+      "source_keys": [
+        "github:1024554267",
+        "github:nousresearch/hermes-agent"
+      ],
+      "aliases": [
+        "github:nousresearch/hermes-agent"
+      ],
+      "source_urls": [
+        "https://github.com/NousResearch/hermes-agent"
+      ],
+      "first_seen_at": "2026-12-19",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-19",
+      "last_reported_date": "2026-12-19",
+      "last_reported_summary": "具备记忆和技能机制的个人 Agent",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-19.md"
       ]
     }
   ]
