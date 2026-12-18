@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-16T23:58:18Z",
+  "last_successful_run_at": "2026-12-17T23:59:14Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4301,6 +4301,118 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-17.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.26709",
+      "title": "AuraWorld",
+      "source_keys": [
+        "arxiv:2612.26709",
+        "github:noizai/auraworld"
+      ],
+      "aliases": [
+        "github:noizai/auraworld"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.26709",
+        "https://github.com/noizai/auraworld"
+      ],
+      "first_seen_at": "2026-12-18",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-18",
+      "last_reported_date": "2026-12-18",
+      "last_reported_summary": "编码智能体通过审阅与修复迭代训练世界专用渲染器。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-18.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2611.09218",
+      "title": "BOXBOX",
+      "source_keys": [
+        "arxiv:2611.09218"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2611.09218"
+      ],
+      "first_seen_at": "2026-12-18",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-18",
+      "last_reported_date": "2026-12-18",
+      "last_reported_summary": "在长期性能优化中按任务反馈动态修订 agent harness。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-18.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.25636",
+      "title": "Apriel Agent Preview",
+      "source_keys": [
+        "arxiv:2612.25636"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.25636"
+      ],
+      "first_seen_at": "2026-12-18",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-18",
+      "last_reported_date": "2026-12-18",
+      "last_reported_summary": "以可验证任务、分阶段训练和模型合并改进企业 agent。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-18.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.26255",
+      "title": "JevAgent",
+      "source_keys": [
+        "arxiv:2612.26255",
+        "github:taoszhang/jevagent"
+      ],
+      "aliases": [
+        "github:taoszhang/jevagent"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.26255",
+        "https://github.com/taoszhang/jevagent"
+      ],
+      "first_seen_at": "2026-12-18",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-18",
+      "last_reported_date": "2026-12-18",
+      "last_reported_summary": "以单次前向决策头选择交互动作。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-18.md"
+      ]
+    },
+    {
+      "work_id": "github:1360639017",
+      "title": "Edulynch/OpenCode-OlympusAgents",
+      "source_keys": [
+        "github:1360639017",
+        "github:edulynch/opencode-olympusagents"
+      ],
+      "aliases": [
+        "github:edulynch/opencode-olympusagents"
+      ],
+      "source_urls": [
+        "https://github.com/Edulynch/OpenCode-OlympusAgents",
+        "https://github.com/edulynch/opencode-olympusagents"
+      ],
+      "first_seen_at": "2026-12-18",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-18",
+      "last_reported_date": "2026-12-18",
+      "last_reported_summary": "OpenCode 的多角色编程 agent 工作流。",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-18.md"
       ]
     }
   ]
