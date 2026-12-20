@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-18T23:57:31Z",
+  "last_successful_run_at": "2026-12-20T00:02:04Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4496,6 +4496,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-19.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.25628",
+      "title": "FEAL",
+      "source_keys": [
+        "arxiv:2612.25628"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.25628"
+      ],
+      "first_seen_at": "2026-12-20",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-20",
+      "last_reported_date": "2026-12-20",
+      "last_reported_summary": "FEAL 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-20.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.29408",
+      "title": "AutoCV-Bench",
+      "source_keys": [
+        "arxiv:2612.29408"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.29408"
+      ],
+      "first_seen_at": "2026-12-20",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-20",
+      "last_reported_date": "2026-12-20",
+      "last_reported_summary": "AutoCV-Bench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-20.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.28290",
+      "title": "Cirrus-Search",
+      "source_keys": [
+        "arxiv:2612.28290"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.28290"
+      ],
+      "first_seen_at": "2026-12-20",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-20",
+      "last_reported_date": "2026-12-20",
+      "last_reported_summary": "Cirrus-Search 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-20.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.28044",
+      "title": "ageval",
+      "source_keys": [
+        "arxiv:2612.28044"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.28044"
+      ],
+      "first_seen_at": "2026-12-20",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-20",
+      "last_reported_date": "2026-12-20",
+      "last_reported_summary": "ageval 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-20.md"
+      ]
+    },
+    {
+      "work_id": "github:1313920791",
+      "title": "alebgl77/harnessmeter",
+      "source_keys": [
+        "github:1313920791",
+        "github:alebgl77/harnessmeter"
+      ],
+      "aliases": [
+        "github:alebgl77/harnessmeter"
+      ],
+      "source_urls": [
+        "https://github.com/alebgl77/harnessmeter"
+      ],
+      "first_seen_at": "2026-12-20",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-20",
+      "last_reported_date": "2026-12-20",
+      "last_reported_summary": "alebgl77/harnessmeter 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-20.md"
       ]
     }
   ]
