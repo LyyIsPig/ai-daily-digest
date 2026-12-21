@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-20T00:02:04Z",
+  "last_successful_run_at": "2026-12-21T00:05:47Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4599,6 +4599,109 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-20.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.11030",
+      "title": "Remembering Is Not Being Right",
+      "source_keys": [
+        "arxiv:2612.11030"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.11030"
+      ],
+      "first_seen_at": "2026-12-21",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-21",
+      "last_reported_date": "2026-12-21",
+      "last_reported_summary": "Remembering Is Not Being Right 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-21.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.21511",
+      "title": "FIDA-Bench",
+      "source_keys": [
+        "arxiv:2612.21511"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.21511"
+      ],
+      "first_seen_at": "2026-12-21",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-21",
+      "last_reported_date": "2026-12-21",
+      "last_reported_summary": "FIDA-Bench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-21.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.29253",
+      "title": "CodeVerifier",
+      "source_keys": [
+        "arxiv:2612.29253"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.29253"
+      ],
+      "first_seen_at": "2026-12-21",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-21",
+      "last_reported_date": "2026-12-21",
+      "last_reported_summary": "CodeVerifier 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-21.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.29005",
+      "title": "SubtleLens",
+      "source_keys": [
+        "arxiv:2612.29005"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.29005"
+      ],
+      "first_seen_at": "2026-12-21",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-21",
+      "last_reported_date": "2026-12-21",
+      "last_reported_summary": "SubtleLens 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-21.md"
+      ]
+    },
+    {
+      "work_id": "github:1502739930",
+      "title": "Candaroglu-Ahmet-Yavuz/Savant-Harness",
+      "source_keys": [
+        "github:1502739930",
+        "github:candaroglu-ahmet-yavuz/savant-harness"
+      ],
+      "aliases": [
+        "github:candaroglu-ahmet-yavuz/savant-harness"
+      ],
+      "source_urls": [
+        "https://github.com/Candaroglu-Ahmet-Yavuz/Savant-Harness"
+      ],
+      "first_seen_at": "2026-12-21",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-21",
+      "last_reported_date": "2026-12-21",
+      "last_reported_summary": "Candaroglu-Ahmet-Yavuz/Savant-Harness 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-21.md"
       ]
     }
   ]
