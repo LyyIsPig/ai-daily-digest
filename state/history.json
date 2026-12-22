@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-21T00:05:47Z",
+  "last_successful_run_at": "2026-12-22T00:05:25Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4702,6 +4702,134 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-21.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.10994",
+      "title": "Recursive Task Evolution",
+      "source_keys": [
+        "arxiv:2612.10994"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.10994"
+      ],
+      "first_seen_at": "2026-12-22",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-22",
+      "last_reported_date": "2026-12-22",
+      "last_reported_summary": "Recursive Task Evolution 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-22.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.28863",
+      "title": "TwinEnv-Bench",
+      "source_keys": [
+        "arxiv:2612.28863"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.28863"
+      ],
+      "first_seen_at": "2026-12-22",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-22",
+      "last_reported_date": "2026-12-22",
+      "last_reported_summary": "TwinEnv-Bench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-22.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.29491",
+      "title": "Web2LongTraj",
+      "source_keys": [
+        "arxiv:2612.29491"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.29491"
+      ],
+      "first_seen_at": "2026-12-22",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-22",
+      "last_reported_date": "2026-12-22",
+      "last_reported_summary": "Web2LongTraj 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-22.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.20556",
+      "title": "vHarness",
+      "source_keys": [
+        "arxiv:2612.20556"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.20556"
+      ],
+      "first_seen_at": "2026-12-22",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-22",
+      "last_reported_date": "2026-12-22",
+      "last_reported_summary": "vHarness 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-22.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.30884",
+      "title": "Remembering What Still Holds",
+      "source_keys": [
+        "arxiv:2612.30884",
+        "github:shibing624/memhub"
+      ],
+      "aliases": [
+        "github:shibing624/memhub"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.30884",
+        "https://github.com/shibing624/memhub"
+      ],
+      "first_seen_at": "2026-12-22",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-22",
+      "last_reported_date": "2026-12-22",
+      "last_reported_summary": "Remembering What Still Holds 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-22.md"
+      ]
+    },
+    {
+      "work_id": "github:1337243125",
+      "title": "paulmeller/awesome-agent-client-protocol",
+      "source_keys": [
+        "github:1337243125",
+        "github:paulmeller/awesome-agent-client-protocol"
+      ],
+      "aliases": [
+        "github:paulmeller/awesome-agent-client-protocol"
+      ],
+      "source_urls": [
+        "https://github.com/paulmeller/awesome-agent-client-protocol",
+        "https://github.com/paulmeller/awesome-agent-client-protocol"
+      ],
+      "first_seen_at": "2026-12-22",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-22",
+      "last_reported_date": "2026-12-22",
+      "last_reported_summary": "paulmeller/awesome-agent-client-protocol 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-22.md"
       ]
     }
   ]
