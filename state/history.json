@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-22T00:05:25Z",
+  "last_successful_run_at": "2026-12-22T23:59:39Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4830,6 +4830,134 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-22.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.34628",
+      "title": "Self-Managing Agent Teams",
+      "source_keys": [
+        "arxiv:2612.34628"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.34628"
+      ],
+      "first_seen_at": "2026-12-23",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-23",
+      "last_reported_date": "2026-12-23",
+      "last_reported_summary": "Self-Managing Agent Teams 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-23.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.32326",
+      "title": "MiaodaBench",
+      "source_keys": [
+        "arxiv:2612.32326"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.32326"
+      ],
+      "first_seen_at": "2026-12-23",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-23",
+      "last_reported_date": "2026-12-23",
+      "last_reported_summary": "MiaodaBench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-23.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.33947",
+      "title": "ProgramBench Pro",
+      "source_keys": [
+        "arxiv:2612.33947"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.33947"
+      ],
+      "first_seen_at": "2026-12-23",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-23",
+      "last_reported_date": "2026-12-23",
+      "last_reported_summary": "ProgramBench Pro 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-23.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.25624",
+      "title": "SpaghettiCodeBench",
+      "source_keys": [
+        "arxiv:2612.25624",
+        "github:coolpku/spaghetticodebench"
+      ],
+      "aliases": [
+        "github:coolpku/spaghetticodebench"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.25624",
+        "https://github.com/coolpku/spaghetticodebench"
+      ],
+      "first_seen_at": "2026-12-23",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-23",
+      "last_reported_date": "2026-12-23",
+      "last_reported_summary": "SpaghettiCodeBench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-23.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.33907",
+      "title": "Clicking the Past",
+      "source_keys": [
+        "arxiv:2612.33907"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.33907"
+      ],
+      "first_seen_at": "2026-12-23",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-23",
+      "last_reported_date": "2026-12-23",
+      "last_reported_summary": "Clicking the Past 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-23.md"
+      ]
+    },
+    {
+      "work_id": "github:1485033487",
+      "title": "Automattic/intelligence",
+      "source_keys": [
+        "github:1485033487",
+        "github:automattic/intelligence"
+      ],
+      "aliases": [
+        "github:automattic/intelligence"
+      ],
+      "source_urls": [
+        "https://github.com/Automattic/intelligence",
+        "https://github.com/automattic/intelligence"
+      ],
+      "first_seen_at": "2026-12-23",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-23",
+      "last_reported_date": "2026-12-23",
+      "last_reported_summary": "Automattic/intelligence 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-23.md"
       ]
     }
   ]
