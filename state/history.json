@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-22T23:59:39Z",
+  "last_successful_run_at": "2026-12-23T23:56:49Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -4958,6 +4958,122 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-23.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.36899",
+      "title": "WorkX",
+      "source_keys": [
+        "arxiv:2612.36899",
+        "github:amap-ml/workx"
+      ],
+      "aliases": [
+        "github:amap-ml/workx"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.36899",
+        "https://github.com/amap-ml/workx"
+      ],
+      "first_seen_at": "2026-12-24",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-24",
+      "last_reported_date": "2026-12-24",
+      "last_reported_summary": "WorkX 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-24.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.35593",
+      "title": "MiniSkydive",
+      "source_keys": [
+        "arxiv:2612.35593",
+        "github:mig-nju/miniskydive"
+      ],
+      "aliases": [
+        "github:mig-nju/miniskydive"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.35593",
+        "https://github.com/mig-nju/miniskydive"
+      ],
+      "first_seen_at": "2026-12-24",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-24",
+      "last_reported_date": "2026-12-24",
+      "last_reported_summary": "MiniSkydive 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-24.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.31265",
+      "title": "Decentralized Agent Swarms",
+      "source_keys": [
+        "arxiv:2612.31265"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.31265"
+      ],
+      "first_seen_at": "2026-12-24",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-24",
+      "last_reported_date": "2026-12-24",
+      "last_reported_summary": "Decentralized Agent Swarms 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-24.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.34253",
+      "title": "RepeatMem",
+      "source_keys": [
+        "arxiv:2612.34253",
+        "github:asmath472/repeatmem"
+      ],
+      "aliases": [
+        "github:asmath472/repeatmem"
+      ],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.34253",
+        "https://github.com/asmath472/repeatmem"
+      ],
+      "first_seen_at": "2026-12-24",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-24",
+      "last_reported_date": "2026-12-24",
+      "last_reported_summary": "RepeatMem 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-24.md"
+      ]
+    },
+    {
+      "work_id": "github:1505654220",
+      "title": "NovusEdge/sift-eval",
+      "source_keys": [
+        "github:1505654220",
+        "github:novusedge/sift-eval"
+      ],
+      "aliases": [
+        "github:novusedge/sift-eval"
+      ],
+      "source_urls": [
+        "https://github.com/NovusEdge/sift-eval",
+        "https://github.com/novusedge/sift-eval"
+      ],
+      "first_seen_at": "2026-12-24",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-24",
+      "last_reported_date": "2026-12-24",
+      "last_reported_summary": "NovusEdge/sift-eval 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-24.md"
       ]
     }
   ]
