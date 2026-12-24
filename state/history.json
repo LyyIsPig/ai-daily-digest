@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-23T23:56:49Z",
+  "last_successful_run_at": "2026-12-24T23:58:18Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -5074,6 +5074,110 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-24.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.39766",
+      "title": "WebsiteBench",
+      "source_keys": [
+        "arxiv:2612.39766"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.39766"
+      ],
+      "first_seen_at": "2026-12-25",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-25",
+      "last_reported_date": "2026-12-25",
+      "last_reported_summary": "WebsiteBench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-25.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.37536",
+      "title": "MemoraX W1",
+      "source_keys": [
+        "arxiv:2612.37536"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.37536"
+      ],
+      "first_seen_at": "2026-12-25",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-25",
+      "last_reported_date": "2026-12-25",
+      "last_reported_summary": "MemoraX W1 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-25.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.38570",
+      "title": "Memory as Program",
+      "source_keys": [
+        "arxiv:2612.38570"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.38570"
+      ],
+      "first_seen_at": "2026-12-25",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-25",
+      "last_reported_date": "2026-12-25",
+      "last_reported_summary": "Memory as Program 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-25.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.29884",
+      "title": "Sandswap",
+      "source_keys": [
+        "arxiv:2612.29884"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.29884"
+      ],
+      "first_seen_at": "2026-12-25",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-25",
+      "last_reported_date": "2026-12-25",
+      "last_reported_summary": "Sandswap 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-25.md"
+      ]
+    },
+    {
+      "work_id": "github:1237441129",
+      "title": "exla-ai/rudder",
+      "source_keys": [
+        "github:1237441129",
+        "github:exla-ai/rudder"
+      ],
+      "aliases": [
+        "github:exla-ai/rudder"
+      ],
+      "source_urls": [
+        "https://github.com/exla-ai/rudder",
+        "https://github.com/exla-ai/rudder"
+      ],
+      "first_seen_at": "2026-12-25",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-25",
+      "last_reported_date": "2026-12-25",
+      "last_reported_summary": "exla-ai/rudder 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-25.md"
       ]
     }
   ]
