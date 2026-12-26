@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "last_successful_run_at": "2026-12-24T23:58:18Z",
+  "last_successful_run_at": "2026-12-25T23:59:57Z",
   "baseline_report": "reports/2026-11-05.md",
   "works": [
     {
@@ -5178,6 +5178,110 @@
       "reported_versions": [],
       "report_paths": [
         "reports/2026-12-25.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.41450",
+      "title": "RSIBench",
+      "source_keys": [
+        "arxiv:2612.41450"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.41450"
+      ],
+      "first_seen_at": "2026-12-26",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-26",
+      "last_reported_date": "2026-12-26",
+      "last_reported_summary": "RSIBench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-26.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.41291",
+      "title": "3DGameAgentBench",
+      "source_keys": [
+        "arxiv:2612.41291"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.41291"
+      ],
+      "first_seen_at": "2026-12-26",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-26",
+      "last_reported_date": "2026-12-26",
+      "last_reported_summary": "3DGameAgentBench 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-26.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.31967",
+      "title": "Organizational AGI",
+      "source_keys": [
+        "arxiv:2612.31967"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.31967"
+      ],
+      "first_seen_at": "2026-12-26",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-26",
+      "last_reported_date": "2026-12-26",
+      "last_reported_summary": "Organizational AGI 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-26.md"
+      ]
+    },
+    {
+      "work_id": "arxiv:2612.40097",
+      "title": "State in Plain Words",
+      "source_keys": [
+        "arxiv:2612.40097"
+      ],
+      "aliases": [],
+      "source_urls": [
+        "https://huggingface.co/papers/2612.40097"
+      ],
+      "first_seen_at": "2026-12-26",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-26",
+      "last_reported_date": "2026-12-26",
+      "last_reported_summary": "State in Plain Words 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-26.md"
+      ]
+    },
+    {
+      "work_id": "github:1489643767",
+      "title": "ade-hq/ade",
+      "source_keys": [
+        "github:1489643767",
+        "github:ade-hq/ade"
+      ],
+      "aliases": [
+        "github:ade-hq/ade"
+      ],
+      "source_urls": [
+        "https://github.com/ade-hq/ade",
+        "https://github.com/ade-hq/ade"
+      ],
+      "first_seen_at": "2026-12-26",
+      "first_seen_precision": "date",
+      "first_reported_date": "2026-12-26",
+      "last_reported_date": "2026-12-26",
+      "last_reported_summary": "ade-hq/ade 方法与评测概览",
+      "reported_versions": [],
+      "report_paths": [
+        "reports/2026-12-26.md"
       ]
     }
   ]
